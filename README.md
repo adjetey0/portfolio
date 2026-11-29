@@ -110,4 +110,4 @@ Deployed on Vercel. Push to the connected repo and Vercel redeploys automaticall
 - X: [@mradjeteynii](https://x.com/mradjeteynii)
 - Instagram: [@west.xds](https://www.instagram.com/salvagenr)
 
-&copy; 2025 Adjei Bismarck. All rights reserved..
+&copy; 2025 Adjei Bismarck. All rights reserved.
